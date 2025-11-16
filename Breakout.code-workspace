@@ -1,0 +1,20 @@
+{
+  "folders": [
+	{
+		"path": "."
+	}
+],
+  "settings": {
+    "sqltools.connections": [
+      {
+        "name": "Neon (DB principale)",
+        "driver": "PostgreSQL",
+        "server": "ep-orange-pine-agys0117-pooler.c-2.eu-central-1.aws.neon.tech",
+        "port": 5432,
+        "database": "neondb",
+        "username": "app_user",
+        "pgOptions": { "ssl": { "rejectUnauthorized": false } }
+      }
+    ]
+  }
+}
